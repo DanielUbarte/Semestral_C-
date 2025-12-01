@@ -118,6 +118,9 @@
     <EmbeddedResource Include="UCOrdenLaboratorio.resx">
       <DependentUpon>UCOrdenLaboratorio.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="UCRegistroUrgencias.resx">
+      <DependentUpon>UCRegistroUrgencias.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>

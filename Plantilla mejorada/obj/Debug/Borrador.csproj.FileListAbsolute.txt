@@ -21,3 +21,15 @@ C:\Users\dresq\OneDrive\Escritorio\Proyecto C#\Sistema-de-Informaci-n-M-dico-Int
 C:\Users\dresq\OneDrive\Escritorio\Proyecto C#\Sistema-de-Informaci-n-M-dico-Integrado\Plantilla mejorada\obj\Debug\Borrador.exe
 C:\Users\dresq\OneDrive\Escritorio\Proyecto C#\Sistema-de-Informaci-n-M-dico-Integrado\Plantilla mejorada\obj\Debug\Borrador.pdb
 C:\Users\dresq\OneDrive\Escritorio\Proyecto C#\Sistema-de-Informaci-n-M-dico-Integrado\Plantilla mejorada\obj\Debug\Borrador.UCOrdenLaboratorio.resources
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\bin\Debug\Borrador.exe.config
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\bin\Debug\Borrador.exe
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\bin\Debug\Borrador.pdb
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.csproj.AssemblyReference.cache
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.exe.config
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.MainForm.resources
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.Properties.Resources.resources
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.UCOrdenLaboratorio.resources
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.csproj.GenerateResource.cache
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.csproj.CoreCompileInputs.cache
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.exe
+C:\Users\Daniel Ubarte\source\repos\Semestral copia\Semestral_C-\Plantilla mejorada\obj\Debug\Borrador.pdb
